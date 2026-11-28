@@ -8,6 +8,7 @@ import { reviewerVenues } from "./publications";
 const news = [
   { date: "September 2026", dateZh: "2026年9月", text: "Started an embodied AI algorithm engineering internship at JD Joy Future Academy, building an automated task-evaluation benchmark for embodied AI.", textZh: "开始在 JD Joy Future Academy（京东探索研究院）实习，建设具身智能自动化任务评测 Benchmark。" },
   { date: "May 2026", dateZh: "2026年5月", text: "See What Matters is accepted by ICML 2026.", textZh: "See What Matters 被 ICML 2026 接收。" },
+  { date: "October 2025", dateZh: "2025年10月", text: "Started a research internship at Stellar Edge AI, working on visual compression to improve VLA task transfer and cross-scenario generalization.", textZh: "开始在 Stellar Edge AI（星衍智能）科研实习，研究通过视觉压缩提升 VLA 模型的任务迁移与跨场景泛化能力。" },
   { date: "June 2025", dateZh: "2025年6月", text: "FusionNet wins 1st place in the NTIRE 2025 Low-Light Enhancement challenge.", textZh: "FusionNet 获得 NTIRE 2025 低光图像增强赛道冠军。" },
   { date: "June 2025", dateZh: "2025年6月", text: "HVI is accepted by CVPR 2025 and released as an open-source implementation.", textZh: "HVI 被 CVPR 2025 接收，并发布开源实现。" },
   { date: "June 2025", dateZh: "2025年6月", text: "Flow-Guided HDR Restoration wins 2nd place in the NTIRE 2025 Burst HDR Restoration challenge.", textZh: "流引导 HDR 恢复工作获得 NTIRE 2025 连拍 HDR 恢复赛道第二名。" },
