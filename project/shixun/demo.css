@@ -1,0 +1,8 @@
+[hidden] { display: none !important; }
+.demo-page { max-width: 58rem; }
+.demo-page .launch { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-block: 1.5rem 0; }
+.demo-button { display: inline-block; border-radius: .5rem; padding: .7rem 1rem; background: #153d35; color: #fff; font-weight: 650; }
+.demo-button:hover, .demo-button:focus-visible { background: #225d51; color: #fff; }
+.demo-guide { max-width: 46rem; }
+.demo-guide ol { padding-inline-start: 1.5rem; }
+.demo-guide li { margin-block: .55rem; }
