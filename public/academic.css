@@ -89,3 +89,49 @@ a:hover{color:#163e65;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:640px){.nav-inner{padding:16px 20px}.site-wrap{padding:0 20px}.hero-card{margin-top:30px}.profile-section{grid-template-columns:1fr;gap:28px}.profile-main h2{font-size:23px}.review-grid{grid-template-columns:1fr}.news-item{grid-template-columns:100px minmax(0,1fr);gap:12px}.timeline-row{grid-template-columns:1fr;gap:4px}.project-page-grid .project-card{grid-template-columns:1fr;gap:16px}.project-visual{height:200px}.publication-hero h1{font-size:30px}.footer{padding:20px;flex-direction:column;gap:5px}}
 @media(max-width:640px){.nav-inner{overflow:visible;white-space:normal;align-items:flex-start;gap:12px}.nav-list{flex:1;flex-wrap:wrap;gap:8px 15px}.language-toggle{margin-left:auto}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+/* Refined research-studio typography and restrained technical details. */
+:root{--ink:#182b3d;--muted:#526575;--line:#dce4eb;--accent:#245e87;--sans:Inter,"Segoe UI","Helvetica Neue","Microsoft YaHei",sans-serif}
+body{background:#fcfdfe;font-size:1rem;-webkit-font-smoothing:antialiased}
+::selection{background:#dcecf7;color:#163a55}
+a:focus-visible,button:focus-visible{outline:2px solid #245e87;outline-offset:5px}
+.top-nav{background:#fcfdfe;border-top:3px solid #243f55}
+.nav-inner{font-size:.875rem;padding-top:21px;padding-bottom:21px}
+.nav-inner .nav-list a{color:#526575;padding:5px 0}
+.nav-inner .nav-list a.active{color:#173e5b;text-decoration:underline;text-decoration-color:#417b9e;text-underline-offset:10px;text-decoration-thickness:2px}
+.language-toggle{font-size:.875rem;border-color:#d0dce5;border-radius:5px;padding:5px 10px;color:#36576f}
+.hero-card{margin-top:54px;margin-bottom:42px}
+.profile-section{grid-template-columns:210px minmax(0,1fr);gap:50px}
+.profile-sidebar{border-right:1px solid var(--line);padding-right:24px}
+.profile-photo{width:152px;height:152px;border-radius:8px;outline:1px solid #dce4eb;outline-offset:5px;margin:5px 0 25px 5px}
+.profile-sidebar h1{font-size:1.85rem;font-weight:650;letter-spacing:-.04em;color:#182b3d}
+.name-cn{font-size:1rem;color:#607586}
+.affiliation,.role,.location,.contact-links{font-size:.875rem}
+.profile-main h2{font-size:clamp(1.6rem,2.7vw,2.05rem);line-height:1.35;letter-spacing:-.035em;color:#163249;font-weight:650}
+.profile-main p{font-size:1rem;line-height:1.85;color:#455a6a}
+.hero-actions{gap:12px;margin-top:28px}
+.button,.button-primary{font-size:.875rem;border:1px solid #d4e0e9;border-radius:5px;padding:8px 13px;background:#fff;color:#245e87}
+.button-primary{background:#eef4f8;border-color:#c7d9e6;font-weight:600}
+.button:hover{background:#eaf2f7;text-decoration:none}
+.section{padding-top:34px;padding-bottom:40px}
+.section-heading{gap:12px}
+.section-heading:before{content:"";height:19px;width:3px;background:#477c9b;flex-shrink:0}
+.section h2{font-size:1.45rem;letter-spacing:-.025em;color:#203b50}
+.news-item{grid-template-columns:138px minmax(0,1fr);padding:9px 0}
+.news-item span,.timeline-row>span,.publication-number{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.875rem;font-variant-numeric:tabular-nums;color:#5e7484}
+.news-item p,.award-list,.review-chip,.timeline-row p,.experience-summary>li,.publication p,.publication .paper-authors,.project-page-grid .project-card p{font-size:1rem;color:#455a6a}
+.timeline-row strong{font-size:1rem;color:#243d50}
+.timeline-row{padding-top:16px;padding-bottom:22px}
+.timeline-row .timeline-location,.project-image-credit,.footer{font-size:.8125rem;color:#627687}
+.review-grid{gap:8px 30px}
+.review-chip{padding:7px 0;border-bottom:1px solid #edf1f5}
+.publication-hero{padding-top:28px;padding-bottom:32px}
+.publication-hero h1{font-size:2.25rem;color:#18344b;font-weight:650}
+.publication h2{color:#203b50;font-size:1.2rem;line-height:1.45}
+.publication-thumb,.project-visual{background:#fff;border:1px solid #dbe5ed;border-radius:7px;box-shadow:0 3px 12px #18344b05}
+.rank-badge{font-size:.8125rem;color:#456b83;background:#f0f5f8;border-color:#d9e5ed;letter-spacing:0}
+.paper-link,.project-actions,.project-actions a{font-size:.875rem}
+.project-page-grid .project-card{padding:28px 0;gap:30px}
+.project-page-grid .project-card strong{font-size:1.3rem;color:#203b50;letter-spacing:-.02em}
+.footer{padding-top:24px;padding-bottom:32px}
+@media(max-width:820px){.profile-section{grid-template-columns:180px minmax(0,1fr);gap:28px}}
+@media(max-width:640px){.profile-section{grid-template-columns:1fr;gap:28px}.profile-sidebar{border-right:0;padding-right:0}.hero-card{margin-top:32px}.profile-main h2{font-size:1.65rem}.news-item{grid-template-columns:105px minmax(0,1fr);gap:12px}.news-item span,.timeline-row>span{font-size:.875rem}.project-page-grid .project-card{gap:18px}.nav-inner{padding-top:14px;padding-bottom:16px}.nav-inner .nav-list a.active{text-underline-offset:4px}.publication-hero h1{font-size:1.9rem}}
