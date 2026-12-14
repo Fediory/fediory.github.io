@@ -14,5 +14,5 @@ const tasks = [
 ];
 
 export function JDExperience({ zh }: { zh: boolean }) {
-  return <div className="jd-experience"><p className="experience-subtitle">{zh ? "算法开发 | 大小脑模型与数据设计" : "Algorithm Development | Big–Small Brain Models and Data Design"}</p><ul className="experience-projects experience-summary">{tasks.map(([en, cn]) => <li key={en}>{zh ? cn : en}</li>)}</ul></div>;
+  return <div className="jd-experience"><p className="experience-subtitle">{zh ? "算法开发" : "Algorithm Development"}</p><ul className="experience-projects experience-summary">{tasks.map(([en, cn]) => <li key={en}>{zh ? cn : en}</li>)}</ul></div>;
 }

@@ -49,7 +49,7 @@
     "The 7th National Collegiate Computer System Capability Contest – “Loongson Cup”, Third Prize (Team Leader)": "第七届全国大学生计算机系统能力大赛“龙芯杯”三等奖（队长）",
     "The 15th “Challenge Cup” Shaanxi Provincial Academic & Technology Competition, Grand Prize (Team Member)": "第十五届“挑战杯”陕西省大学生课外学术科技作品竞赛特等奖（队员）"
   };
-  translations["Algorithm Development | Big–Small Brain Models and Data Design"] = "算法开发 | 大小脑模型与数据设计";
+  translations["Algorithm Development"] = "算法开发";
   translations["JD Joy Future Academy · Embodied AI Algorithms"] = "京东探索研究院 · 具身智能算法";
   translations["Design big–small brain VLM–VA models to improve generalization across multi-camera environments."] = "设计大小脑 VLM-VA 模型，提升多相机环境变化下的泛化能力。";
   translations["Build automated real-robot evaluation benchmarks for logistics and household scenarios."] = "建设物流与家庭场景的真机 Benchmark 及自动化评测平台。";
