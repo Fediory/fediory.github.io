@@ -8,8 +8,8 @@ const tasks = [
     "建设物流与家庭场景的真机 Benchmark 及自动化评测平台。"
   ],
   [
-    "Analyze, curate, and evaluate the Nuwa egocentric dataset for the Suqian data factory.",
-    "参与宿迁数据工厂项目，开展女娲 Ego 数据集的分析、清洗与质量评测。"
+    "Design a physical-law evaluation benchmark for video generation models, comprising 375 simulated scene videos across 15 physical laws × 5 materials × 5 camera viewpoints.",
+    "设计覆盖 15 种物理规律的视频生成模型评测 Benchmark：15 种物理规律 × 5 种材质 × 5 个机位，共计 375 条仿真场景视频。"
   ]
 ];
 

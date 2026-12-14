@@ -53,7 +53,7 @@
   translations["JD Joy Future Academy · Embodied AI Algorithms"] = "京东探索研究院 · 具身智能算法";
   translations["Design big–small brain VLM–VA models to improve generalization across multi-camera environments."] = "设计大小脑 VLM-VA 模型，提升多相机环境变化下的泛化能力。";
   translations["Build automated real-robot evaluation benchmarks for logistics and household scenarios."] = "建设物流与家庭场景的真机 Benchmark 及自动化评测平台。";
-  translations["Analyze, curate, and evaluate the Nuwa egocentric dataset for the Suqian data factory."] = "参与宿迁数据工厂项目，开展女娲 Ego 数据集的分析、清洗与质量评测。";
+  translations["Design a physical-law evaluation benchmark for video generation models, comprising 375 simulated scene videos across 15 physical laws × 5 materials × 5 camera viewpoints."] = "设计覆盖 15 种物理规律的视频生成模型评测 Benchmark：15 种物理规律 × 5 种材质 × 5 个机位，共计 375 条仿真场景视频。";
   translations["October 2025"] = "2025年10月";
   translations["Started a research internship at Stellar Edge AI, working on visual compression to improve VLA task transfer and cross-scenario generalization."] = "开始在 Stellar Edge AI（星衍智能）科研实习，研究通过视觉压缩提升 VLA 模型的任务迁移与跨场景泛化能力。";
   const entries = [];
