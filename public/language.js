@@ -57,6 +57,12 @@
   translations["Design a physical-law evaluation benchmark for video generation models, comprising 375 simulated scene videos across 15 physical laws × 5 materials × 5 camera viewpoints."] = "设计覆盖 15 种物理规律的视频生成模型评测 Benchmark：15 种物理规律 × 5 种材质 × 5 个机位，共计 375 条仿真场景视频。";
   translations["October 2025"] = "2025年10月";
   translations["Started a research internship at Stellar Edge AI, working on visual compression to improve VLA task transfer and cross-scenario generalization."] = "开始在 Stellar Edge AI（星衍智能）科研实习，研究通过视觉压缩提升 VLA 模型的任务迁移与跨场景泛化能力。";
+  translations["Total papers"] = "论文总数";
+  translations["Main track"] = "主会";
+  translations["Journal"] = "期刊";
+  translations["Workshop"] = "研讨会";
+  translations["Preprint"] = "预印本";
+  translations["First or co-first"] = "一作或共同一作";
   const entries = [];
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   while (walker.nextNode()) {

@@ -24,7 +24,14 @@ a:hover{color:#163e65;text-decoration:underline;text-underline-offset:3px}
 .hero-card{margin:48px 0 36px;padding:0 0 16px;border:0;border-radius:0;background:none;box-shadow:none;overflow:visible}
 .profile-section{grid-template-columns:200px minmax(0,1fr);gap:54px}
 .profile-photo{width:152px;height:152px;border:0;border-radius:4px;filter:none;margin-bottom:16px}
-.eyebrow,.hero-kicker,.project-index,.project-image-index,.publication-stats{display:none}
+.eyebrow,.hero-kicker,.project-index,.project-image-index{display:none}
+.publication-hero .publication-stats{display:grid;grid-template-columns:repeat(5,1fr) 1.3fr;gap:18px 0;margin:24px 0 0;padding:0;list-style:none;color:#486174;font-size:.875rem;text-transform:none;letter-spacing:0}
+.publication-stats li{display:grid;gap:4px;padding-left:18px;border-left:1px solid var(--line)}
+.publication-stats li:first-child{border:0;padding-left:0}
+.publication-hero .publication-stats strong{font:600 1.8rem/1.2 ui-monospace,Consolas,monospace;color:#19384f;margin:0}
+.publication-hero .publication-stats li:first-child strong{color:#186993}
+@media(max-width:780px){.publication-hero .publication-stats{grid-template-columns:repeat(3,1fr)}.publication-stats li:nth-child(4){padding-left:0;border:0}}
+@media(max-width:480px){.publication-hero .publication-stats{grid-template-columns:repeat(2,1fr)}.publication-stats li:nth-child(4){padding-left:18px;border-left:1px solid var(--line)}.publication-stats li:nth-child(odd){padding-left:0;border:0}}
 .profile-sidebar h1{font-size:28px;letter-spacing:-.02em;line-height:1.25}
 .name-cn{color:#666;margin:5px 0 18px}
 .affiliation{color:#333;font-weight:400}
