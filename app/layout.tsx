@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "Yixu Feng (冯宜湑) - Homepage",
   description: "Yixu Feng (冯宜湑) is an MPhil student at the University of Sydney working on embodied AI, VLA systems, and low-light image enhancement.",
   keywords: ["Yixu Feng", "冯宜湑", "embodied AI", "Vision-Language-Action", "low-light image enhancement"],
-  icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
+  icons: { icon: "/favicon.svg?v=f1", shortcut: "/favicon.svg?v=f1" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
