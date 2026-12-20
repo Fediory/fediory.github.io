@@ -15,7 +15,7 @@
   translations["Developing an automated task-evaluation benchmark for embodied AI to improve overall model evaluation efficiency and support faster, more effective model iteration."] = "负责构建具身智能自动化任务评测 Benchmark，提升模型整体评测效率，并支持更快速、有效的模型迭代。";
   translations["Copper-Policy: Focus on the Representation for Robust Robot Manipulation"] = "Copper-Policy：聚焦表征学习，实现鲁棒机器人操作";
   translations["December 2026"] = "2026年12月";
-  translations["Our paper Copper-Policy has been accepted at ICLR."] = "我们的论文 Copper-Policy 被 ICLR 接收。";
+  translations["Our paper Copper-Policy has been accepted at ICLR 2027."] = "我们的论文 Copper-Policy 被 ICLR 2027 接收。";
   translations["· Second author · Accepted"] = "· 第二作者 · 已接收";
   translations["Jointly learns a compact world representation and robot policy through temporal joint-embedding prediction, improving robust manipulation without pixel-level future generation."] = "通过时序联合嵌入预测，共同学习紧凑的世界表征与机器人策略；无需生成像素级未来画面，也能提升机器人操作的鲁棒性。";
   const replacements = {

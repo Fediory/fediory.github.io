@@ -6,7 +6,7 @@ import { SiteNav } from "./components/site-nav";
 import { reviewerVenues } from "./publications";
 
 const news = [
-  { date: "December 2026", dateZh: "2026年12月", text: "Our paper Copper-Policy has been accepted at ICLR.", textZh: "我们的论文 Copper-Policy 被 ICLR 接收。" },
+  { date: "December 2026", dateZh: "2026年12月", text: "Our paper Copper-Policy has been accepted at ICLR 2027.", textZh: "我们的论文 Copper-Policy 被 ICLR 2027 接收。" },
   { date: "September 2026", dateZh: "2026年9月", text: "Started an embodied AI algorithm engineering internship at JD Joy Future Academy, building an automated task-evaluation benchmark for embodied AI.", textZh: "开始在 JD Joy Future Academy（京东探索研究院）实习，建设具身智能自动化任务评测 Benchmark。" },
   { date: "May 2026", dateZh: "2026年5月", text: "See What Matters is accepted by ICML 2026.", textZh: "See What Matters 被 ICML 2026 接收。" },
   { date: "October 2025", dateZh: "2025年10月", text: "Started a research internship at Stellar Edge AI, working on visual compression to improve VLA task transfer and cross-scenario generalization.", textZh: "开始在 Stellar Edge AI（星衍智能）科研实习，研究通过视觉压缩提升 VLA 模型的任务迁移与跨场景泛化能力。" },
