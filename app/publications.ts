@@ -182,4 +182,5 @@ export const reviewerVenues = [
   "Conference on Computer Vision and Pattern Recognition (CVPR)",
   "International Conference on Machine Learning (ICML)",
   "International Conference on Learning Representations (ICLR)",
+  "Robotics: Science and Systems (RSS)",
 ];
