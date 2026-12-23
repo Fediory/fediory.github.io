@@ -139,6 +139,16 @@ export const publications: Publication[] = [
     image: "/publication-images/hvi-original.png",
     imageAlt: "Motivation and color-space comparison from the paper",
   },
+  {
+    title: "Auriga-Atom — Hierarchical Composition of Deliberative Planners and Action Models",
+    venue: "Tech Report", authors: "", note: "",
+    description: "Auriga-Atom connects high-level planning and robot action through a four-layer architecture with closed-loop feedback.",
+    descriptionZh: "Auriga-Atom 通过四层架构和闭环反馈，将高层规划与机器人动作执行相连接。",
+    link: "https://github.com/StellarEdge-AI/Auriga-Atom/blob/main/docs/Auriga-Atom-Technical-Report.pdf",
+    paperPageHref: "https://auriga.stelledge.com/atom/",
+    image: "/publication-images/auriga-atom.png",
+    imageAlt: "Auriga-Atom architecture",
+  },
 ];
 
 export const reviewerVenues = [

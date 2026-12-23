@@ -58,6 +58,10 @@
   translations["October 2025"] = "2025年10月";
   translations["Started a research internship at Stellar Edge AI, working on visual compression to improve VLA task transfer and cross-scenario generalization."] = "开始在 Stellar Edge AI（星衍智能）科研实习，研究通过视觉压缩提升 VLA 模型的任务迁移与跨场景泛化能力。";
   translations["Total papers"] = "论文总数";
+  translations["Total publications"] = "成果总数";
+  translations["Auriga-Atom connects high-level planning and robot action through a four-layer architecture with closed-loop feedback."] = "Auriga-Atom 通过四层架构和闭环反馈，将高层规划与机器人动作执行相连接。";
+  translations["Read report ↗"] = "阅读报告 ↗";
+  translations["Project page ↗"] = "项目主页 ↗";
   translations["Main track"] = "主会";
   translations["Journal"] = "期刊";
   translations["Workshop"] = "研讨会";
