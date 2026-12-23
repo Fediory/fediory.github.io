@@ -149,6 +149,16 @@ export const publications: Publication[] = [
     image: "/publication-images/auriga-atom.png",
     imageAlt: "Auriga-Atom architecture",
   },
+  {
+    title: "StellaVLA: In-Context Structured Demonstration for Generalizable Vision-Language-Action Models",
+    venue: "Tech Report", authors: "", note: "",
+    description: "StellaVLA retrieves one demonstration and uses its subgoals and movements to guide a robot in unfamiliar settings without fine-tuning.",
+    descriptionZh: "StellaVLA 检索一条示范，利用其中的子目标和动作信息引导机器人适应陌生环境，无需微调。",
+    link: "https://arxiv.org/pdf/2608.11671",
+    paperPageHref: "https://stelledge.com/blog/stellavla",
+    image: "/publication-images/stellavla.png",
+    imageAlt: "StellaVLA overview",
+  },
 ];
 
 export const reviewerVenues = [
